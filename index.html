@@ -388,18 +388,14 @@ if (window.RASTREAR) {
 
   /* ===== COMPORTAMENTO ===== */
   (function () {
-    function track(ev, data) { try { if (window.fbq) fbq('track', ev, data || {}); } catch (e) {} }
-
-    // Botões dos planos: dispara InitiateCheckout e manda para o checkout, preservando os parâmetros da URL (utm, fbclid).
+    // Botões dos planos: mandam para o checkout, preservando os parâmetros da URL (utm, fbclid).
     document.querySelectorAll('[data-plan]').forEach(function (a) {
       var plan = a.getAttribute('data-plan');
       var base = CHECKOUT[plan];
       if (!base) return;
       var qs = window.location.search ? window.location.search.replace(/^\?/, '') : '';
       a.href = base + (qs ? (base.indexOf('?') > -1 ? '&' : '?') + qs : '');
-      a.addEventListener('click', function () {
-        track('InitiateCheckout', { content_name: 'Acelera Shopee - ' + plan, currency: 'BRL', value: plan === 'vip' ? 79 : 39 });
-      });
+      // InitiateCheckout: quem dispara é o Utmify (testado em 29/12/2026). Não repetir aqui para não contar em dobro.
     });
 
     // Depoimentos: só renderiza se houver imagens reais.

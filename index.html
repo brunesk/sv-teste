@@ -124,12 +124,9 @@ if (window.RASTREAR) {
 
   !function(w,d,t){w.TiktokAnalyticsObject=t;var q=w[t]=w[t]||[];q.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];q.setAndDefer=function(o,m){o[m]=function(){o.push([m].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<q.methods.length;i++)q.setAndDefer(q,q.methods[i]);q.load=function(e,n){var u="https://analytics.tiktok.com/i18n/pixel/events.js";q._i=q._i||{};q._i[e]=[];q._i[e]._u=u;q._t=q._t||{};q._t[e]=+new Date;q._o=q._o||{};q._o[e]=n||{};var s=d.createElement("script");s.async=!0;s.src=u+"?sdkid="+e+"&lib="+t;var x=d.getElementsByTagName("script")[0];x.parentNode.insertBefore(s,x)};q.load("D86H6Q3C77UA4K9QFIBG");q.page()}(window,document,"ttq");
 
-  window.pixelId = "6a0d2711d9ff1a6bfdd8287a";
-  ["https://cdn.utmify.com.br/scripts/pixel/pixel.js","https://cdn.utmify.com.br/scripts/utms/latest.js"].forEach(function (u, i) {
-    var s = document.createElement("script"); s.async = true; s.defer = true; s.src = u;
-    if (i === 1) s.setAttribute("data-utmify-prevent-subids", "");
-    document.head.appendChild(s);
-  });
+  // Utmify: só o script que leva as UTMs até a Hotmart. O pixel deles está desativado na conta (PIXEL_DISABLED, 29/12/2026).
+  var u = document.createElement("script"); u.async = true; u.src = "https://cdn.utmify.com.br/scripts/utms/latest.js";
+  u.setAttribute("data-utmify-prevent-subids", ""); document.head.appendChild(u);
 }
 </script>
 </head>
@@ -395,7 +392,7 @@ if (window.RASTREAR) {
       if (!base) return;
       var qs = window.location.search ? window.location.search.replace(/^\?/, '') : '';
       a.href = base + (qs ? (base.indexOf('?') > -1 ? '&' : '?') + qs : '');
-      // InitiateCheckout: quem dispara é o Utmify (testado em 29/12/2026). Não repetir aqui para não contar em dobro.
+      // InitiateCheckout: não disparar aqui. O checkout da Hotmart já envia pela integração com o Meta; conferir no Gerenciador de Eventos.
     });
 
     // Depoimentos: só renderiza se houver imagens reais.

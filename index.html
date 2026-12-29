@@ -6,135 +6,166 @@
 <meta name="robots" content="noindex,nofollow"> <!-- REMOVER ao publicar de verdade -->
 <title>Treinamento Acelera Shopee | Bruno Ferracini</title>
 <meta name="description" content="Treinamento prático de Shopee Ads e GMV Max: aprenda a montar, acompanhar e ajustar seus anúncios com os números da sua loja.">
-<meta name="theme-color" content="#D9410F">
-<meta property="og:title" content="Pare de anunciar no escuro na Shopee">
+<meta name="theme-color" content="#070504">
+<meta property="og:title" content="Pare de queimar dinheiro no Shopee Ads">
 <meta property="og:description" content="Treinamento prático de Shopee Ads e GMV Max, com Bruno Ferracini.">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="bruno-recorte.webp" type="image/webp">
 <style>
-:root{--tinta:#12233A;--tinta-2:#4B5C72;--ceu:#DCE8F3;--ceu-2:#F1F6FA;--risco:#CBD8E5;--laranja:#D9410F;--acao-2:#AF3007;--titulo:"Gabarito","Trebuchet MS",sans-serif;--texto:"Figtree",system-ui,sans-serif;--lado:max(20px,calc(50vw - 580px))}
+:root{--preto:#070504;--carvao:#15100D;--linha:#33261E;--claro:#F6F1EC;--cinza:#C9BDB3;--tinta:#16100C;--laranja:#FF6B16;--brilho:linear-gradient(#FFA25C,#FF6B16 48%,#E85400);--lado:max(20px,calc(50vw - 570px))}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:400 17px/1.5 var(--texto);color:var(--tinta);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{font:400 17px/1.55 Archivo,system-ui,sans-serif;color:#fff;background:var(--preto);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%}a{color:inherit}ul{list-style:none}
-h1,h2,h3{font-family:var(--titulo);font-weight:800;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h1,h2,h3,.larga{font-stretch:125%;font-weight:850;line-height:1.02;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(39px,5.5vw,74px)}h2{font-size:clamp(35px,4.9vw,64px)}
+h1 em,h2 em{font-style:normal;color:var(--laranja)}h1 em{display:block}
 p{text-wrap:pretty}
-:focus-visible{outline:3px solid #1B6FB5;outline-offset:3px;border-radius:6px}
-section,.topo,footer{padding-inline:var(--lado)}
-section{padding-block:clamp(60px,9vw,120px)}
-h2{font-size:clamp(35px,5.4vw,68px)}
-.apoio{font-size:clamp(17px,1.6vw,20px);color:var(--tinta-2);max-width:52ch;margin-top:14px}
-.botao{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:14px 30px;border:0;border-radius:14px;background:var(--laranja);color:#fff;font:700 19px/1.2 var(--texto);text-align:center;text-decoration:none;cursor:pointer;transition:background .15s,transform .15s}
-.botao:hover{background:var(--acao-2)}.botao:active{transform:scale(.98)}
-.botao.escuro{background:var(--tinta)}.botao.escuro:hover{background:#0A1626}
+:focus-visible{outline:3px solid #6FC3FF;outline-offset:3px;border-radius:8px}
+section{padding:clamp(76px,9vw,124px) var(--lado)}
+.centro{text-align:center}.sub{color:var(--cinza);font-size:clamp(17px,1.6vw,20px);max-width:54ch;margin:18px auto 0}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:64px;padding:16px 32px;border:0;border-radius:16px;background:var(--brilho);color:#140A04;font:800 17px/1.2 Archivo,sans-serif;font-stretch:112%;text-align:center;text-decoration:none;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 0 rgba(0,0,0,.18),0 14px 44px -10px rgba(255,107,22,.6);transition:transform .15s,filter .15s}
+.botao:hover{transform:translateY(-2px);filter:brightness(1.07)}.botao:active{transform:none}
+.botao svg{width:19px;flex:none}
+.botao.preto{background:linear-gradient(#3A2F28,#0D0907 60%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 16px 34px -12px rgba(0,0,0,.6)}
+.painel{margin-inline:12px;padding-inline:max(20px,calc(50vw - 582px));border-radius:36px}
 
 /* Topo */
-.topo{position:relative;background:var(--laranja);color:#fff;display:grid;overflow:hidden}
-.marca{display:flex;align-items:center;gap:12px;padding-top:20px;font-weight:700;font-size:16px;position:relative;z-index:2}
-.marca img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 3px #fff}
-.chamada{position:relative;z-index:2;padding-top:26px}
-h1{font-weight:900;font-size:clamp(52px,14.6vw,74px);line-height:.94;letter-spacing:-.022em}
-.chamada p{margin:18px 0 22px;font-size:18px;font-weight:500;line-height:1.42;max-width:38ch}
-.chamada small{display:block;margin-top:12px;font-size:15.5px;font-weight:600}
-.foto{position:relative;height:300px;margin:14px calc(-1*var(--lado)) 0 0}
-.foto::before{content:"";position:absolute;right:-46px;top:34px;width:380px;height:380px;border-radius:50%;background:var(--ceu);animation:disco .7s cubic-bezier(.2,.8,.2,1) both}
-.foto img{position:absolute;right:-4px;bottom:0;width:310px;height:auto;max-width:none;animation:sobe .7s .1s cubic-bezier(.2,.8,.2,1) both}
-@keyframes disco{from{transform:scale(.6)}}@keyframes sobe{from{transform:translateY(50px)}}
+.topo{position:relative;overflow:hidden;padding-inline:var(--lado);background:radial-gradient(900px 560px at 50% 100%,#A33C00 0,#451A03 38%,transparent 74%)}
+.topo::before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/74px 74px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 50% 0/74px 74px;-webkit-mask:radial-gradient(700px 480px at 50% 80%,#000,transparent);mask:radial-gradient(700px 480px at 50% 80%,#000,transparent)}
+.topo>*{position:relative}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+nav .marca{display:flex;align-items:center;gap:11px;font-weight:800;font-stretch:115%;font-size:16px;line-height:1.05}
+nav .marca img{width:50px;height:50px}
+nav div:nth-child(2){display:none;gap:32px}nav div a{text-decoration:none;font-weight:500;font-size:15.5px;color:#E9DFD7}nav div a:hover{color:#fff}
+nav .botao{min-height:46px;padding:10px 18px;font-size:14.5px;border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 0 rgba(0,0,0,.18)}
+.chamada{padding-top:34px}
+.chamada .sub b{color:#fff}
+.chamada .botao{margin-top:28px}
+.fatos{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin-top:20px;font-size:15.5px;color:var(--cinza)}.fatos b{color:#fff}
+.cena{height:390px;margin-top:18px;max-width:1080px;margin-inline:auto;perspective:1200px}
+.cena>*{position:absolute}
+.cena::before{content:"";position:absolute;left:50%;top:40px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:radial-gradient(circle at 50% 34%,#FF9C52,#FF6B16 46%,#B33F00);box-shadow:0 0 120px 10px rgba(255,107,22,.5)}
+.cena .foto{left:50%;bottom:0;width:372px;max-width:none;height:auto;margin-left:-186px;-webkit-mask:linear-gradient(90deg,transparent,#000 9% 86%,transparent);mask:linear-gradient(90deg,transparent,#000 9% 86%,transparent);animation:sobe .8s cubic-bezier(.2,.8,.2,1) both}
+.ficha{width:270px;padding:22px;border-radius:16px;background:linear-gradient(135deg,#fff,#F0E8E0);color:var(--tinta);box-shadow:0 34px 60px -18px rgba(0,0,0,.8);text-align:left}
+.ficha strong{display:block;font-size:23px}
+.ficha dl{margin-top:12px;font-size:14.5px}.ficha dl div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #DDD0C5}.ficha dd{font-weight:700}
+.ficha dl .total{margin:10px -8px 0;padding:11px 12px;border:0;border-radius:10px;background:var(--laranja);font-weight:800}.ficha .total dd{font-weight:850}
+.f1{left:0;bottom:-26px;transform:rotateY(16deg) rotate(-5deg)}.f2{right:0;bottom:-26px;transform:rotateY(-16deg) rotate(5deg)}
+.f2 ul{display:grid;gap:8px;margin-top:14px}.f2 li{padding:12px 14px;border-radius:11px;background:var(--tinta);color:#fff;font-weight:800;font-stretch:112%;font-size:16px}.f2 li:first-child{background:var(--laranja);color:var(--tinta)}.f2 li span{display:block;font-weight:500;font-stretch:100%;font-size:13px}
+.selo{right:50%;margin-right:-218px;top:-16px;width:112px;height:112px;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 35% 25%,#fff,#E6DCD3);color:var(--tinta);box-shadow:0 0 0 5px #fff,0 18px 40px rgba(0,0,0,.6);font-size:14px;line-height:1.15;font-weight:700;transform:rotate(9deg)}.selo b{font-size:27px;font-weight:850;font-stretch:125%;letter-spacing:-.04em;line-height:1}
+@keyframes sobe{from{transform:translateY(70px)}}
 
-/* Desafio */
-.desafio{background:var(--ceu)}
-.jogo{margin-top:34px;background:#fff;border-radius:24px;padding:24px 20px;display:grid;gap:24px}
-.passo{font-weight:600;color:var(--tinta-2);font-size:15.5px}
-.jogo h3{font-size:27px;margin-top:4px}
-.dados{display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px}
-.dados div{padding-right:8px}.dados div+div{border-left:1px solid var(--risco);padding-left:12px}
-.dados dt{font-size:14px;line-height:1.3;color:var(--tinta-2);min-height:2.6em}
-.dados dd{font:800 clamp(25px,3.8vw,46px)/1.1 var(--titulo);letter-spacing:-.02em;white-space:nowrap}
-.opcoes{display:grid;gap:10px;align-content:start}
-.opcoes button{min-height:58px;border:2px solid var(--tinta);border-radius:14px;background:#fff;color:var(--tinta);font:700 18px var(--texto);cursor:pointer;transition:background .15s,color .15s}
-.opcoes button:hover:enabled{background:var(--tinta);color:#fff}
-.opcoes button:disabled{cursor:default;border-color:var(--risco);color:var(--tinta-2)}
-.opcoes button.certa:disabled{background:var(--tinta);border-color:var(--tinta);color:#fff}
-.opcoes button.errada:disabled{text-decoration:line-through}
-.resposta{border-top:1px solid var(--risco);padding-top:20px}
-.resposta strong{display:block;font:800 25px/1.15 var(--titulo)}
-.resposta p{margin:8px 0 18px;max-width:62ch}
-.letra{font-size:14.5px;color:var(--tinta-2);margin-top:14px}
+.faixa{overflow:hidden;border-block:1px solid var(--linha);background:var(--preto);position:relative;z-index:2}
+.faixa div{display:flex;width:max-content;animation:anda 36s linear infinite}
+.faixa span{display:flex;align-items:center;gap:30px;padding:19px 30px 19px 0;font-weight:700;font-stretch:118%;font-size:14.5px;white-space:nowrap}
+.faixa span::before{content:"";width:8px;height:8px;border-radius:3px;background:var(--laranja);box-shadow:0 0 12px var(--laranja)}
+@keyframes anda{to{transform:translateX(-50%)}}
 
-/* Conteúdo */
-.lista{margin-top:36px;border-top:2px solid var(--tinta)}
-.lista li{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid var(--risco)}
-.lista h3{font-size:clamp(25px,3vw,36px);line-height:1.08}
-.lista p{color:var(--tinta-2);max-width:54ch}
+.resumo{margin-top:12px;padding-block:38px;background:radial-gradient(600px 300px at 85% 0,#FFB377,transparent),var(--laranja);color:var(--tinta);display:grid;gap:26px;text-align:center}
+.resumo b{display:block;font-size:clamp(38px,3.9vw,52px);white-space:nowrap}.resumo span{font-weight:600;font-size:16px}
 
 /* Alunos */
-.alunos{background:var(--tinta);color:#fff}
-.falas{display:grid;gap:38px;margin-top:38px}
-blockquote{font:700 23px/1.25 var(--titulo);letter-spacing:-.01em}
-.maior blockquote{font-size:clamp(30px,4.3vw,54px);line-height:1.08;letter-spacing:-.02em}
-figcaption{margin-top:12px;color:#BFD0E2;font-size:16px}
-.print{min-height:44px;border:0;background:none;color:#fff;font:600 16px var(--texto);text-decoration:underline;text-decoration-color:#FF7A4D;text-decoration-thickness:2px;text-underline-offset:5px;cursor:pointer}
-.alunos .letra{color:#BFD0E2;margin-top:34px;max-width:70ch}
-dialog{margin:auto;width:min(92vw,560px);border:0;border-radius:18px;overflow:hidden;background:#fff}
-dialog::backdrop{background:rgba(10,22,38,.85)}dialog img{width:100%}
-dialog button{width:100%;min-height:54px;border:0;background:#fff;color:var(--tinta);font:700 17px var(--texto);cursor:pointer}
+.alunos{margin-top:12px;background:var(--claro);color:var(--tinta)}
+.alunos .sub,.alunos .letra{color:#5E5048}
+.risca{background:linear-gradient(var(--laranja),var(--laranja)) 0 92%/100% .26em no-repeat}
+.prints{display:grid;gap:22px;margin-top:46px}
+.prints figure{background:#fff;border-radius:24px;padding:14px;box-shadow:0 24px 50px -22px rgba(60,30,10,.35),0 0 0 1px rgba(60,30,10,.07);align-self:start}
+.prints img{width:100%;border-radius:14px}
+.prints figcaption{padding:12px 6px 2px;font-weight:800;font-stretch:112%;font-size:17px}.prints figcaption span{display:block;font-weight:400;font-stretch:100%;font-size:15px;color:#5E5048}
+.letra{font-size:14.5px;margin:34px auto 0;max-width:70ch;color:var(--cinza)}
+
+/* Desafio */
+.jogo{margin:46px auto 0;max-width:1000px;border-radius:30px;padding:26px 20px;border:1px solid var(--linha);background:radial-gradient(620px 320px at 100% 0,#5B2405,transparent 72%),var(--carvao);display:grid;gap:26px;text-align:left}
+.jogo h3{font-size:29px;margin-top:6px}.passo{color:var(--cinza);font-weight:600;font-size:15.5px}
+.dados{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.dados div{background:#0A0706;border:1px solid var(--linha);border-radius:16px;padding:13px 11px}
+.dados dt{font-size:13.5px;line-height:1.3;color:var(--cinza);min-height:2.6em}
+.dados dd{font-size:clamp(21px,3vw,36px);margin-top:5px;white-space:nowrap}
+.opcoes{display:grid;gap:10px}
+.opcoes button{min-height:64px;border:1px solid #58443A;border-radius:16px;background:linear-gradient(#3A2D25,#211814);color:#fff;font:800 19px Archivo,sans-serif;font-stretch:118%;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.14);transition:border-color .15s,transform .15s}
+.opcoes button:hover:enabled{border-color:var(--laranja);transform:translateY(-2px)}
+.opcoes button:disabled{cursor:default;color:#A3958B}
+.opcoes button.certa:disabled{background:var(--brilho);color:#140A04;box-shadow:0 0 44px -6px rgba(255,107,22,.75)}
+.opcoes button.errada:disabled{text-decoration:line-through}
+.resposta{border-top:1px solid var(--linha);padding-top:22px}.resposta strong{display:block;font-size:26px}.resposta p{margin:9px 0 20px;max-width:62ch;color:#E9DFD7}
+
+/* Conteúdo */
+.blocos{display:grid;gap:14px;margin-top:46px}
+.bloco{border:1px solid var(--linha);border-radius:28px;padding:26px 24px;background:var(--carvao);display:flex;flex-direction:column;gap:28px;overflow:hidden}
+.bloco h3{font-size:26px;letter-spacing:-.035em}.bloco p{margin-top:10px;color:var(--cinza)}
+.vis{margin-top:auto;min-height:120px;display:grid;align-items:end}
+.barras{grid-auto-flow:column;gap:9px;height:150px}.barras i{border-radius:10px 10px 0 0;background:linear-gradient(#4A382E,#211814)}.barras i:last-child{background:var(--brilho);box-shadow:0 0 44px rgba(255,107,22,.5)}
+.checa{gap:9px}.checa span{display:flex;align-items:center;gap:12px;background:#0A0706;border-radius:12px;padding:12px 14px;font-weight:600;font-size:15.5px}
+.checa span::before{content:"";flex:none;width:22px;height:22px;border-radius:7px;background:var(--laranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' fill='none' stroke='%23140A04' stroke-width='3'%3E%3Cpath d='m6 11.5 3.5 3.5L16 7.5'/%3E%3C/svg%3E")}
+.grade{grid-template-columns:repeat(4,1fr);gap:9px}.grade i{aspect-ratio:1;border-radius:13px;background:linear-gradient(135deg,#3A2D25,#1C1410)}.grade i:nth-child(6){background:var(--brilho);box-shadow:0 0 44px rgba(255,107,22,.55)}
+.vis svg{width:100%;height:150px}
 
 /* Planos */
-.planos{display:grid;gap:18px;margin-top:38px}
-.plano{border-radius:24px;padding:28px 22px;display:flex;flex-direction:column}
-.vip{background:var(--laranja);color:#fff}.basico{background:var(--ceu-2)}
-.plano h3{font-size:29px}.plano>p{margin-top:8px}
-.plano .preco{font:900 78px/1 var(--titulo);letter-spacing:-.025em;margin-top:22px}
-.basico .preco{font-size:56px}
-.preco+p{font-weight:600;margin-top:4px}
-.plano ul{display:grid;gap:11px;margin:22px 0 26px}
-.plano li{position:relative;padding-left:30px;line-height:1.4}
-.plano li::before{content:"";position:absolute;left:2px;top:.36em;width:15px;height:8px;border:solid currentColor;border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.planos{display:grid;gap:16px;margin:48px auto 0;max-width:1040px;text-align:left}
+.plano{border-radius:32px;padding:30px 24px;display:flex;flex-direction:column}
+.vip{background:radial-gradient(520px 340px at 90% 0,#FFB87F,transparent 75%),linear-gradient(#FF7A2A,#F25C06);color:var(--tinta);box-shadow:0 30px 110px -30px rgba(255,107,22,.7)}
+.basico{background:var(--carvao);border:1px solid var(--linha)}
+.plano h3{font-size:31px}.plano .preco{font-size:clamp(66px,9vw,112px);line-height:.95;margin-top:22px}.basico .preco{font-size:58px}
+.plano .vezes{font-weight:700;margin-top:6px}
+.plano ul{display:grid;gap:11px;margin:24px 0 28px}
+.plano li{position:relative;padding-left:32px;line-height:1.4;font-weight:500}
+.plano li::before{content:"";position:absolute;left:3px;top:.32em;width:16px;height:8px;border:solid currentColor;border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.basico li::before{border-color:var(--laranja)}
 .plano .botao{margin-top:auto}
-.garantia{margin-top:26px;font-size:18px;max-width:64ch}
+.basico .botao{background:#fff;box-shadow:none}
 
-/* Bruno e dúvidas */
-.bruno{background:var(--ceu);display:grid;gap:30px}
-.bruno img{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
-.bruno p{margin-top:16px;font-size:18.5px;max-width:52ch}
-.duvidas{display:grid;gap:26px}
-details{border-bottom:1px solid var(--risco)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px;padding:14px 0;font-weight:700;font-size:19px;line-height:1.3}
+/* Bruno */
+.bruno{display:grid;gap:34px}
+.bruno img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:32px;border:1px solid var(--linha)}
+.bruno p{margin-top:18px;color:#E0D5CC;font-size:18px;max-width:54ch}
+
+/* Dúvidas */
+.duvidas{padding-top:20px}
+.duvidas>div{max-width:820px;margin:42px auto 0;display:grid;gap:10px;text-align:left}
+details{background:var(--carvao);border:1px solid var(--linha);border-radius:20px;padding:0 20px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:70px;padding:14px 0;font-weight:700;font-size:18px;line-height:1.3}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid var(--laranja);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .2s}
-details[open] summary::after{transform:rotate(225deg)}
-details p{padding-bottom:20px;color:var(--tinta-2);max-width:62ch}
-.fim{background:var(--laranja);color:#fff}.fim h2{font-weight:900;font-size:clamp(42px,8vw,104px);line-height:.96;letter-spacing:-.022em;margin-bottom:30px}
-footer{padding-block:30px 110px;font-size:14.5px;color:var(--tinta-2)}
-footer p+p{margin-top:8px}footer a{display:inline-flex;min-height:44px;align-items:center;margin-right:18px;font-weight:600;color:var(--tinta)}
-.barra{position:fixed;inset:auto 0 0;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -1px 0 var(--risco);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
-.barra.on{transform:none;visibility:visible}
-.barra b{font:800 21px/1.1 var(--titulo)}.barra span{display:block;font-size:13.5px;color:var(--tinta-2)}
-.barra .botao{min-height:50px;padding:10px 22px;font-size:17px}
+details[open] summary::after{transform:rotate(225deg)}details p{padding-bottom:22px;color:var(--cinza)}
 
+.fim{position:relative;overflow:hidden;background:radial-gradient(640px 460px at 50% 100%,#FFC08E,transparent 75%),var(--laranja);color:var(--tinta);padding-bottom:0}
+.fim .sub{color:#2B1709;font-weight:500}.fim .botao{margin-top:28px}
+.arco{width:min(340px,88%);margin:42px auto 0;border-radius:170px 170px 0 0;background:var(--tinta);overflow:hidden}.arco img{width:112%;max-width:none;height:auto;margin:26px 0 0 -9%}
+footer{padding:36px var(--lado) 124px;font-size:14.5px;color:var(--cinza);text-align:center}
+footer p{max-width:86ch;margin:8px auto 0}footer a{display:inline-flex;min-height:44px;align-items:center;margin:0 10px;font-weight:600;color:#fff}
+
+.pilula{position:fixed;z-index:9;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,150%);visibility:hidden;width:max-content;max-width:calc(100vw - 24px);display:flex;align-items:center;gap:18px;padding:8px 8px 8px 20px;border-radius:20px;background:rgba(28,20,15,.95);border:1px solid #58443A;box-shadow:0 18px 44px rgba(0,0,0,.5);font-weight:600;font-size:15.5px;line-height:1.25;transition:transform .3s,visibility .3s}
+.pilula.on{transform:translate(-50%,0);visibility:visible}.pilula b{color:#FF8A42}
+.pilula .botao{min-height:48px;padding:10px 20px;font-size:15px;border-radius:13px;box-shadow:inset 0 1px 0 rgba(255,255,255,.6);white-space:nowrap}
+
+@media(max-width:699px){
+  .fatos{gap:4px 16px;font-size:14.5px}
+  .cena{height:500px;margin-inline:-12px}.cena::before{width:330px;height:330px;margin-left:-165px;top:46px}
+  .cena .foto{width:320px;margin-left:-160px;bottom:142px;-webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
+  .selo{margin-right:-172px;width:96px;height:96px;top:22px;font-size:12.5px}.selo b{font-size:21px}
+  .cena .ficha{width:calc(50% - 4px);padding:15px 13px;border-radius:14px}.ficha strong{font-size:16.5px;white-space:nowrap}
+  .f1{left:0;bottom:20px;transform:rotate(-2.5deg)}.f2{right:0;bottom:20px;transform:rotate(2.5deg)}
+  .ficha dl{font-size:13px;margin-top:8px}.ficha dl .total{margin:9px -4px 0;padding:10px 9px}
+  .f2 ul{gap:6px;margin-top:11px}.f2 li{padding:9px 11px;font-size:14.5px;border-radius:9px}.f2 li span{display:none}
+  .dados dt{min-height:3.9em}
+}
+@media(min-width:700px){
+  .resumo{grid-template-columns:repeat(3,1fr)}.resumo div+div{border-left:1px solid rgba(22,16,12,.25)}
+  .prints{grid-template-columns:1fr 1fr;gap:30px;max-width:980px;margin-inline:auto}
+  .prints figure:nth-child(1){transform:rotate(-1.6deg)}.prints figure:nth-child(2){transform:rotate(1.4deg);margin-top:34px}.prints figure:nth-child(3){transform:rotate(1.1deg)}.prints figure:nth-child(4){transform:rotate(-1.3deg);margin-top:-46px}
+  .blocos{grid-template-columns:repeat(6,1fr)}.bloco{grid-column:span 2;padding:32px}.bloco.g{grid-column:span 3}
+}
 @media(min-width:900px){
-  .topo{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);min-height:min(780px,94vh);grid-template-rows:auto 1fr}
-  .marca{grid-column:1/-1;padding-top:28px}
-  .chamada{align-self:center;padding-block:24px 56px}
-  h1{font-size:clamp(76px,8.1vw,122px)}
-  .chamada p{font-size:21px;margin:26px 0 30px}
-  .foto{height:auto;margin-top:0;align-self:stretch}
-  .foto::before{width:660px;height:660px;right:-90px;top:auto;bottom:-170px}
-  .foto img{width:clamp(460px,43vw,600px)}
-  .jogo{grid-template-columns:1.5fr 1fr;padding:40px;gap:32px 56px}
-  .jogo h3{font-size:36px}.resposta{grid-column:1/-1}
-  .dados div+div{padding-left:24px}.dados dt{min-height:0;font-size:15.5px}
-  .lista li{grid-template-columns:1fr 1fr;gap:40px;align-items:baseline;padding:28px 0}
-  .falas{grid-template-columns:repeat(3,1fr);gap:56px 44px}.maior{grid-column:1/-1;max-width:1040px}
-  .planos{grid-template-columns:1.5fr 1fr;align-items:end}
-  .plano{padding:40px}.vip .preco{font-size:124px}.vip h3{font-size:40px}
-  .vip ul{grid-template-columns:1fr 1fr;gap:13px 28px}
-  .bruno{grid-template-columns:420px 1fr;gap:72px;align-items:center}
-  .duvidas{grid-template-columns:1fr 1.5fr;gap:60px}
-  .barra{display:none}footer{padding-bottom:40px}
+  nav{padding-block:24px}nav div:nth-child(2){display:flex}
+  .chamada{padding-top:44px}.cena{height:470px}
+  .cena .foto{width:480px;margin-left:-240px}.cena::before{width:520px;height:520px;margin-left:-260px;top:50px}.selo{margin-right:-268px;top:2px;width:126px;height:126px}.f1{left:56px;bottom:24px}.f2{right:56px;bottom:24px}.ficha{width:310px;padding:28px}.ficha strong{font-size:27px}.ficha dl{font-size:16px}
+  .jogo{grid-template-columns:1.55fr 1fr;padding:40px;gap:32px 44px}.jogo h3{font-size:36px}.resposta{grid-column:1/-1}.dados dt{min-height:0}.dados div{padding:16px}
+  .planos{grid-template-columns:1.5fr 1fr;align-items:end}.plano{padding:42px}.vip ul{grid-template-columns:1fr 1fr;gap:13px 24px}
+  .bruno{grid-template-columns:440px 1fr;gap:70px;align-items:center}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
 </style>
@@ -159,29 +190,56 @@ if (window.RASTREAR) {
 </script>
 </head>
 <body>
-<header class="topo">
-  <div class="marca"><img src="logo.png" alt="" width="52" height="52">Treinamento Acelera Shopee</div>
+<header class="topo centro">
+  <nav>
+    <div class="marca"><img src="logo.png" alt="" width="50" height="50"><span>Acelera<br>Shopee</span></div>
+    <div><a href="#alunos">Alunos</a><a href="#conteudo">O que tem dentro</a><a href="#duvidas">Dúvidas</a></div>
+    <a class="botao" href="#planos">Ver planos</a>
+  </nav>
   <div class="chamada">
-    <h1>Pare de anunciar no escuro na Shopee.</h1>
-    <p>Aprenda a montar, acompanhar e ajustar seus anúncios no GMV Max olhando para os números da sua loja, mesmo começando do zero.</p>
-    <a class="botao escuro" href="#planos">Quero aprender</a>
-    <small>A partir de R$ 39, com 7 dias de garantia</small>
+    <h1>Pare de queimar dinheiro <em>no Shopee Ads.</em></h1>
+    <p class="sub">Aprenda a montar, acompanhar e ajustar suas campanhas no GMV Max <b>com os números da sua loja</b>, mesmo começando do zero.</p>
+    <a class="botao" href="#planos">Quero o treinamento <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
+    <div class="fatos"><span>A partir de <b>R$ 39</b></span><span><b>Pix</b> ou cartão</span><span>Aulas <b>online</b></span></div>
   </div>
-  <div class="foto"><img src="bruno-recorte.webp" alt="Bruno Ferracini" width="520" height="520"></div>
+  <div class="cena">
+    <img class="foto" src="bruno-recorte.webp" alt="Bruno Ferracini" width="520" height="520">
+    <div class="ficha f1"><strong class="larga">ROAS mínimo</strong><dl><div><dt>Preço de venda</dt><dd>R$ 60</dd></div><div><dt>Sobra antes do Ads</dt><dd>R$ 20</dd></div><div class="total"><dt>Empata com ROAS</dt><dd>3</dd></div></dl></div>
+    <div class="ficha f2"><strong class="larga">E agora?</strong><ul><li>Escalar<span>Está sobrando</span></li><li>Ajustar<span>Está quase</span></li><li>Pausar<span>Está custando</span></li></ul></div>
+    <div class="selo"><b>7 dias</b>de garantia</div>
+  </div>
 </header>
 
+<div class="faixa" aria-hidden="true"><div><span>GMV Max</span><span>ROAS mínimo</span><span>Anúncio Triplo A+</span><span>Escolha de produtos</span><span>Análise de concorrentes</span><span>Afiliados da Shopee</span><span>Escalar, ajustar ou pausar</span><span>GMV Max</span><span>ROAS mínimo</span><span>Anúncio Triplo A+</span><span>Escolha de produtos</span><span>Análise de concorrentes</span><span>Afiliados da Shopee</span><span>Escalar, ajustar ou pausar</span></div></div>
+
 <main>
-<section class="desafio" id="desafio">
-  <h2>Escalar, ajustar ou pausar?</h2>
-  <p class="apoio">Três produtos, três decisões. É o tipo de escolha que você faz toda semana na sua loja.</p>
+<div class="painel resumo">
+  <div><b class="larga">Do zero</b><span>não precisa saber anunciar</span></div>
+  <div><b class="larga">Na prática</b><span>você aplica na sua própria loja</span></div>
+  <div><b class="larga">Comigo</b><span>dúvidas no WhatsApp, no VIP</span></div>
+</div>
+
+<section class="painel alunos centro" id="alunos">
+  <h2>Olha o que os alunos <span class="risca">me mandaram.</span></h2>
+  <div class="prints">
+    <figure><img src="depoimentos/aluno-4.webp" alt="Mensagem de Marcella elogiando o atendimento do Bruno, que responde sempre no privado ou no grupo" loading="lazy"><figcaption>Marcella<span>no grupo de alunos</span></figcaption></figure>
+    <figure><img src="depoimentos/aluno-3.webp" alt="Mensagem de Willian: já vendia na Shopee, tinha medo de usar o Ads e com o curso entendeu que não é tão complicado" loading="lazy"><figcaption>Willian<span>tinha medo de usar o Ads</span></figcaption></figure>
+    <figure><img src="depoimentos/aluno-2.webp" alt="Mensagem de Tatiana: já fez outros cursos e neste conseguiu entender sobre o Ads" loading="lazy"><figcaption>Tatiana<span>já tinha feito outros cursos</span></figcaption></figure>
+    <figure><img src="depoimentos/aluno-1.webp" alt="Comentário de Patricia, encantada com a riqueza de dicas e orientações do curso" loading="lazy"><figcaption>Patricia<span>comentário no Facebook</span></figcaption></figure>
+  </div>
+  <p class="letra">Mensagens reais. Sobrenomes e telefones foram escondidos. Os resultados variam conforme a loja, o produto e a aplicação.</p>
+</section>
+
+<section class="centro" id="desafio">
+  <h2>Escalar, ajustar <em>ou pausar?</em></h2>
+  <p class="sub">Faça o teste com três produtos. O primeiro engana muita gente.</p>
   <div class="jogo">
     <div>
-      <p class="passo" id="j-passo"></p>
-      <h3 id="j-nome"></h3>
+      <p class="passo" id="j-passo"></p><h3 id="j-nome"></h3>
       <dl class="dados">
-        <div><dt>Preço de venda</dt><dd id="j-preco"></dd></div>
-        <div><dt>Sobra antes do anúncio</dt><dd id="j-sobra"></dd></div>
-        <div><dt>ROAS do anúncio</dt><dd id="j-roas"></dd></div>
+        <div><dt>Preço de venda</dt><dd class="larga" id="j-preco"></dd></div>
+        <div><dt>Sobra antes do Ads</dt><dd class="larga" id="j-sobra"></dd></div>
+        <div><dt>ROAS do anúncio</dt><dd class="larga" id="j-roas"></dd></div>
       </dl>
     </div>
     <div class="opcoes" id="j-opcoes">
@@ -190,65 +248,54 @@ if (window.RASTREAR) {
       <button type="button" data-r="pausar">Pausar</button>
     </div>
     <div class="resposta" id="j-resposta" aria-live="polite" hidden>
-      <strong id="j-titulo"></strong><p id="j-texto"></p>
+      <strong class="larga" id="j-titulo"></strong><p id="j-texto"></p>
       <button class="botao" type="button" id="j-proximo"></button>
     </div>
   </div>
   <p class="letra">Produtos e números inventados para o exercício. "Sobra" é o que fica depois do custo do produto e das taxas.</p>
 </section>
 
-<section id="conteudo">
-  <h2>O que você aprende</h2>
-  <ul class="lista">
-    <li><h3>Montar sua campanha no GMV Max</h3><p>O que cada configuração faz e um modelo de campanha simples para você aplicar na sua loja.</p></li>
-    <li><h3>Decidir pelo número</h3><p>Quando vale investir mais em um produto, quando ajustar e quando parar de gastar com ele.</p></li>
-    <li><h3>Arrumar o anúncio antes de pagar por clique</h3><p>O checklist do Anúncio Triplo A+ para revisar título, imagens e estrutura.</p></li>
-    <li><h3>Escolher o que vender</h3><p>Como procurar produtos com potencial e analisar os concorrentes antes de apostar em um item.</p></li>
-    <li><h3>Usar os afiliados da Shopee</h3><p>Como desbloquear o programa e fazer outras pessoas divulgarem seus produtos.</p></li>
-  </ul>
-</section>
-
-<section class="alunos" id="alunos">
-  <h2>Quem fez, conta</h2>
-  <div class="falas">
-    <figure class="maior"><blockquote>“O atendimento do Bruno é SURREAL! Ele te responde SEMPRE no privado ou aqui, sempre disposto a ajudar, a orientar, dar dicas.”</blockquote><figcaption>Marcella, no grupo de alunos</figcaption><button class="print" type="button" data-print="4">Ver o print</button></figure>
-    <figure><blockquote>“Já fiz outros cursos. E nesse curso seu, que consegui entender sobre o ADS.”</blockquote><figcaption>Tatiana</figcaption><button class="print" type="button" data-print="2">Ver o print</button></figure>
-    <figure><blockquote>“Já vendo na Shopee a alguns anos, porém sempre tive medo e receio de usar o ADS. Através do Curso pude entender que não é tão complicado.”</blockquote><figcaption>Willian</figcaption><button class="print" type="button" data-print="3">Ver o print</button></figure>
-    <figure><blockquote>“Comprei agora o curso, e estou encantada com a riqueza de dicas e orientações.”</blockquote><figcaption>Patricia</figcaption><button class="print" type="button" data-print="1">Ver o print</button></figure>
+<section class="centro" id="conteudo" style="padding-top:0">
+  <h2>O que tem <em>no treinamento.</em></h2>
+  <div class="blocos" style="text-align:left">
+    <article class="bloco g"><div><h3>Sua campanha no GMV Max</h3><p>O que cada configuração faz e um modelo simples para você aplicar na sua loja.</p></div><div class="vis barras" aria-hidden="true"><i style="height:34%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:63%"></i><i style="height:74%"></i><i style="height:100%"></i></div></article>
+    <article class="bloco g"><div><h3>Anúncio Triplo A+</h3><p>O checklist para arrumar o anúncio antes de pagar por clique.</p></div><div class="vis checa" aria-hidden="true"><span>Título</span><span>Imagens</span><span>Estrutura</span></div></article>
+    <article class="bloco"><div><h3>Escolha de produtos</h3><p>Como achar itens com potencial e analisar os concorrentes.</p></div><div class="vis grade" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+    <article class="bloco"><div><h3>Decisão pelo número</h3><p>Quando investir mais, quando ajustar e quando parar de gastar.</p></div><div class="vis" aria-hidden="true"><svg viewBox="0 0 280 150" fill="none"><path d="M4 92h272" stroke="#6B564A" stroke-width="2" stroke-dasharray="6 7"/><path d="M4 130c40-4 50-30 86-26s40 22 74 4 50-78 106-88" stroke="#FF6B16" stroke-width="6" stroke-linecap="round"/><circle cx="270" cy="20" r="9" fill="#fff"/></svg></div></article>
+    <article class="bloco"><div><h3>Afiliados da Shopee</h3><p>Como desbloquear e ter outras pessoas divulgando seus produtos.</p></div><div class="vis" aria-hidden="true"><svg viewBox="0 0 280 150"><g stroke="#6B564A" stroke-width="2"><path d="M140 75 40 28M140 75 34 118M140 75l98-52M140 75l106 40M140 75v-60M140 75v62"/></g><g fill="#58443A"><circle cx="40" cy="28" r="13"/><circle cx="34" cy="118" r="13"/><circle cx="238" cy="23" r="13"/><circle cx="246" cy="115" r="13"/><circle cx="140" cy="14" r="11"/><circle cx="140" cy="137" r="11"/></g><circle cx="140" cy="75" r="27" fill="#FF6B16"/></svg></div></article>
   </div>
-  <p class="letra">Mensagens reais de alunos. Sobrenomes e telefones foram escondidos. Os resultados variam conforme a loja, o produto e a aplicação.</p>
 </section>
 
-<section id="planos">
-  <h2>Escolha como começar</h2>
-  <p class="apoio">Pagamento único pela Hotmart, no Pix ou no cartão. O acesso chega no seu e-mail.</p>
+<section class="centro" id="planos" style="padding-top:0">
+  <h2>Escolha <em>seu plano.</em></h2>
+  <p class="sub">Pagamento único pela Hotmart. O acesso chega no seu e-mail.</p>
   <div class="planos">
     <article class="plano vip">
       <h3>VIP</h3><p>O treinamento completo, comigo por perto.</p>
-      <p class="preco">R$ 79</p><p>ou 11x de R$ 8,77</p>
+      <p class="preco larga">R$ 79</p><p class="vezes">ou 11x de R$ 8,77</p>
       <ul><li>Todas as aulas, do zero ao avançado</li><li>Dúvidas comigo no WhatsApp</li><li>Acesso vitalício e atualizações</li><li>Grupo de alunos</li><li>Escolha de produtos e concorrentes</li><li>Afiliados da Shopee</li></ul>
-      <a class="botao escuro" href="#" data-plan="vip">Quero o VIP</a>
+      <a class="botao preto" href="#" data-plan="vip">Quero o VIP <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
     </article>
     <article class="plano basico">
       <h3>Básico</h3><p>Para conhecer o método.</p>
-      <p class="preco">R$ 39</p><p>ou 5x de R$ 8,64</p>
+      <p class="preco larga">R$ 39</p><p class="vezes">ou 5x de R$ 8,64</p>
       <ul><li>4 aulas do treinamento</li><li>Checklist do Anúncio Triplo A+</li><li>Modelo de campanha no GMV Max</li><li>Grupo de alunos</li></ul>
-      <a class="botao escuro" href="#" data-plan="basico">Quero o Básico</a>
+      <a class="botao" href="#" data-plan="basico">Quero o Básico</a>
     </article>
   </div>
-  <p class="garantia"><b>Garantia de 7 dias.</b> Entre, assista e veja se é para você. Se não gostar, peça o reembolso na Hotmart e receba tudo de volta.</p>
+  <p class="sub"><b style="color:#fff">Garantia de 7 dias.</b> Entre, assista e veja se é para você. Se não gostar, peça o reembolso na Hotmart e receba tudo de volta.</p>
 </section>
 
-<section class="bruno" id="bruno">
+<section class="bruno" id="bruno" style="padding-top:0">
   <img src="bruno.jpeg" alt="Bruno Ferracini" loading="lazy">
-  <div><h2>Oi, eu sou o Bruno.</h2>
-  <p>Eu já tinha uma loja física quando decidi vender pela internet. Se eu sabia vender no balcão, podia aprender a vender na tela.</p>
-  <p>Aprendi errando. Não encontrei ninguém que dissesse com clareza o que fazer e em que ordem, então organizei o meu próprio caminho.</p>
-  <p>O Acelera Shopee é esse passo a passo, com os meus erros e acertos, para você não precisar repetir os mesmos tropeços.</p></div>
+  <div><h2>Eu também <em>aprendi errando.</em></h2>
+  <p>Sou o Bruno Ferracini. Eu já tinha uma loja física quando decidi vender pela internet. Se eu sabia vender no balcão, podia aprender a vender na tela.</p>
+  <p>Não encontrei ninguém que dissesse com clareza o que fazer e em que ordem, então organizei o meu próprio caminho.</p>
+  <p>O Acelera Shopee é esse passo a passo, com os meus erros e acertos, para você não repetir os mesmos tropeços.</p></div>
 </section>
 
-<section class="duvidas" id="duvidas">
-  <h2>Ficou alguma dúvida?</h2>
+<section class="centro duvidas" id="duvidas">
+  <h2>Dúvidas</h2>
   <div>
     <details><summary>Preciso já saber anunciar?</summary><p>Não. O treinamento começa do básico. Ajuda se você já tem, ou está montando, uma loja na Shopee para aplicar as aulas.</p></details>
     <details><summary>Como recebo o acesso?</summary><p>Depois da compra, a Hotmart envia seu login e sua senha por e-mail.</p></details>
@@ -258,7 +305,12 @@ if (window.RASTREAR) {
   </div>
 </section>
 
-<section class="fim"><h2>Sua próxima campanha pode ser menos chute.</h2><a class="botao escuro" href="#planos">Ver os planos</a></section>
+<section class="painel fim centro">
+  <h2>Sua próxima campanha, com a conta feita.</h2>
+  <p class="sub">Comece hoje, a partir de R$ 39, com 7 dias de garantia.</p>
+  <a class="botao preto" href="#planos">Ver os planos <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
+  <div class="arco"><img src="bruno-recorte.webp" alt="" width="520" height="520" loading="lazy"></div>
+</section>
 </main>
 
 <footer>
@@ -268,8 +320,7 @@ if (window.RASTREAR) {
   <p>© 2026 Bruno Ferracini</p>
 </footer>
 
-<div class="barra" id="barra"><div><b>A partir de R$ 39</b><span>7 dias de garantia</span></div><a class="botao" href="#planos">Ver planos</a></div>
-<dialog id="dlg" aria-label="Print da mensagem"><img alt="Print da mensagem do aluno"><button type="button">Fechar</button></dialog>
+<div class="pilula" id="barra"><span>Treinamento a partir de <b>R$ 39</b></span><a class="botao" href="#planos">Ver planos</a></div>
 
 <script>
 var CHECKOUT = {
@@ -315,17 +366,13 @@ var CHECKOUT = {
   });
   mostra();
 
-  var d = $('dlg');
-  document.querySelectorAll('[data-print]').forEach(function (b) { b.addEventListener('click', function () { d.querySelector('img').src = 'depoimentos/aluno-' + b.dataset.print + '.webp'; d.showModal(); }); });
-  d.addEventListener('click', function (e) { if (e.target.tagName !== 'IMG') d.close(); });
-
-  // Barra do celular: aparece depois do topo e some quando os planos estão na tela.
+  // Barra flutuante: aparece depois do topo e some no desafio, nos planos e no final.
   if ('IntersectionObserver' in window) {
     var v = {}, o = new IntersectionObserver(function (es) {
       es.forEach(function (e) { v[e.target.className + e.target.id] = e.isIntersecting; });
       $('barra').classList.toggle('on', !Object.keys(v).some(function (k) { return v[k]; }));
     });
-    [document.querySelector('.topo'), $('planos'), document.querySelector('.fim')].forEach(function (e) { o.observe(e); });
+    [document.querySelector('.topo'), $('desafio'), $('planos'), document.querySelector('.fim')].forEach(function (e) { o.observe(e); });
   }
 })();
 </script>

@@ -167,6 +167,35 @@ footer p{max-width:86ch;margin:8px auto 0}footer a{display:inline-flex;min-heigh
   .planos{grid-template-columns:1.5fr 1fr;align-items:end}.plano{padding:42px}.vip ul{grid-template-columns:1fr 1fr;gap:13px 24px}
   .bruno{grid-template-columns:440px 1fr;gap:70px;align-items:center}
 }
+
+/* Movimento. Só liga com JS (classe .mov) e respeita "reduzir movimento" do aparelho. */
+.moldura{border-radius:32px;overflow:hidden;border:1px solid var(--linha)}.bruno .moldura img{border:0;border-radius:0}
+.botao{position:relative;overflow:hidden}.botao svg{transition:transform .25s}.botao:hover svg{transform:translateX(5px)}
+.mov .cena{--mx:0;--my:0;--s:0;--lx:1}
+.mov .cena::before{translate:calc(var(--mx)*-26px) calc(var(--s)*90px);scale:calc(1 + var(--s)*.22)}
+.mov .cena .foto{translate:calc(var(--mx)*18px) calc(var(--s)*34px)}
+.mov .f1{translate:calc((var(--mx)*54px - var(--s)*110px)*var(--lx)) calc(var(--my)*30px - var(--s)*90px);rotate:calc(var(--s)*-12deg*var(--lx))}
+.mov .f2{translate:calc((var(--mx)*54px + var(--s)*110px)*var(--lx)) calc(var(--my)*30px - var(--s)*130px);rotate:calc(var(--s)*12deg*var(--lx))}
+.mov .selo{translate:calc(var(--mx)*84px*var(--lx)) calc(var(--my)*46px - var(--s)*150px);animation:balanca 5s ease-in-out infinite}
+@keyframes balanca{0%,100%{transform:rotate(5deg)}50%{transform:rotate(14deg)}}
+.mov .topo::before{translate:0 calc(var(--g,0)*1px)}
+.mov .topo .botao:not(nav .botao)::after,.mov .vip .botao::after,.mov .fim .botao::after{content:"";position:absolute;inset:-20% auto -20% 0;width:38%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-160%) skewX(-18deg);animation:luz 5.5s ease-in-out 1.5s infinite}
+.mov .vip .botao::after,.mov .fim .botao::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent)}
+@keyframes luz{0%,55%{transform:translateX(-160%) skewX(-18deg)}85%,100%{transform:translateX(420%) skewX(-18deg)}}
+.surge{opacity:0;scale:.95;transition:opacity .7s var(--d,0s),scale .9s cubic-bezier(.2,.8,.2,1) var(--d,0s)}.surge.on{opacity:1;scale:1}
+.sobe{opacity:0;translate:0 38px;transition:opacity .7s var(--d,0s),translate .9s cubic-bezier(.2,.8,.2,1) var(--d,0s)}.sobe.on{opacity:1;translate:0 0}
+.mov .risca{background-size:0 .26em;transition:background-size .9s .35s cubic-bezier(.2,.8,.2,1)}.mov .on .risca{background-size:100% .26em}
+.mov .barras i{transform:scaleY(.06);transform-origin:bottom;transition:transform .9s cubic-bezier(.2,.8,.2,1) calc(.2s + var(--n)*.09s)}.mov .on .barras i{transform:none}
+.mov .checa span{opacity:.25;transition:opacity .4s calc(.3s + var(--n)*.28s)}.mov .checa span::before{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.7,.5,1) calc(.3s + var(--n)*.28s)}.mov .on .checa span{opacity:1}.mov .on .checa span::before{transform:none}
+.traco{stroke-dasharray:1;stroke-dashoffset:0}.mov .traco{stroke-dashoffset:1;transition:stroke-dashoffset 1.6s .3s ease-in-out}.mov .on .traco{stroke-dashoffset:0}
+.mov .ponta{opacity:0;transition:opacity .3s 1.75s}.mov .on .ponta{opacity:1}
+.mov .on .rede circle{animation:pulsa 2.8s ease-in-out calc(var(--n)*.3s) infinite}@keyframes pulsa{0%,60%,100%{fill:#58443A}25%{fill:#FF6B16}}
+.mov .on .grade i:nth-child(6){animation:acende 3s ease-in-out infinite}@keyframes acende{50%{box-shadow:0 0 70px 6px rgba(255,107,22,.75)}}
+.luzinha{position:relative}.luzinha::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(340px circle at var(--px,50%) var(--py,50%),rgba(255,140,70,.2),transparent 70%)}.luzinha:hover::after{opacity:1}
+.inclina{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:opacity .7s var(--d,0s),scale .9s cubic-bezier(.2,.8,.2,1) var(--d,0s),transform .25s ease-out}
+.troca{animation:troca .45s cubic-bezier(.2,.8,.2,1)}@keyframes troca{from{opacity:0;translate:26px 0}}
+.mov .bruno .moldura img{scale:1.14}
+@media(max-width:699px){.mov .cena{--lx:0}.mov .f1{translate:0 calc(var(--s)*-26px)}.mov .f2{translate:0 calc(var(--s)*-58px)}.mov .selo{translate:0 calc(var(--s)*-80px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
 </style>
 
@@ -261,8 +290,8 @@ if (window.RASTREAR) {
     <article class="bloco g"><div><h3>Sua campanha no GMV Max</h3><p>O que cada configuração faz e um modelo simples para você aplicar na sua loja.</p></div><div class="vis barras" aria-hidden="true"><i style="height:34%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:63%"></i><i style="height:74%"></i><i style="height:100%"></i></div></article>
     <article class="bloco g"><div><h3>Anúncio Triplo A+</h3><p>O checklist para arrumar o anúncio antes de pagar por clique.</p></div><div class="vis checa" aria-hidden="true"><span>Título</span><span>Imagens</span><span>Estrutura</span></div></article>
     <article class="bloco"><div><h3>Escolha de produtos</h3><p>Como achar itens com potencial e analisar os concorrentes.</p></div><div class="vis grade" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
-    <article class="bloco"><div><h3>Decisão pelo número</h3><p>Quando investir mais, quando ajustar e quando parar de gastar.</p></div><div class="vis" aria-hidden="true"><svg viewBox="0 0 280 150" fill="none"><path d="M4 92h272" stroke="#6B564A" stroke-width="2" stroke-dasharray="6 7"/><path d="M4 130c40-4 50-30 86-26s40 22 74 4 50-78 106-88" stroke="#FF6B16" stroke-width="6" stroke-linecap="round"/><circle cx="270" cy="20" r="9" fill="#fff"/></svg></div></article>
-    <article class="bloco"><div><h3>Afiliados da Shopee</h3><p>Como desbloquear e ter outras pessoas divulgando seus produtos.</p></div><div class="vis" aria-hidden="true"><svg viewBox="0 0 280 150"><g stroke="#6B564A" stroke-width="2"><path d="M140 75 40 28M140 75 34 118M140 75l98-52M140 75l106 40M140 75v-60M140 75v62"/></g><g fill="#58443A"><circle cx="40" cy="28" r="13"/><circle cx="34" cy="118" r="13"/><circle cx="238" cy="23" r="13"/><circle cx="246" cy="115" r="13"/><circle cx="140" cy="14" r="11"/><circle cx="140" cy="137" r="11"/></g><circle cx="140" cy="75" r="27" fill="#FF6B16"/></svg></div></article>
+    <article class="bloco"><div><h3>Decisão pelo número</h3><p>Quando investir mais, quando ajustar e quando parar de gastar.</p></div><div class="vis" aria-hidden="true"><svg viewBox="0 0 280 150" fill="none"><path d="M4 92h272" stroke="#6B564A" stroke-width="2" stroke-dasharray="6 7"/><path d="M4 130c40-4 50-30 86-26s40 22 74 4 50-78 106-88" class="traco" pathLength="1" stroke="#FF6B16" stroke-width="6"/><circle class="ponta" cx="270" cy="20" r="9" fill="#fff"/></svg></div></article>
+    <article class="bloco"><div><h3>Afiliados da Shopee</h3><p>Como desbloquear e ter outras pessoas divulgando seus produtos.</p></div><div class="vis" aria-hidden="true"><svg viewBox="0 0 280 150"><g stroke="#6B564A" stroke-width="2"><path d="M140 75 40 28M140 75 34 118M140 75l98-52M140 75l106 40M140 75v-60M140 75v62"/></g><g class="rede" fill="#58443A"><circle cx="40" cy="28" r="13"/><circle cx="34" cy="118" r="13"/><circle cx="238" cy="23" r="13"/><circle cx="246" cy="115" r="13"/><circle cx="140" cy="14" r="11"/><circle cx="140" cy="137" r="11"/></g><circle cx="140" cy="75" r="27" fill="#FF6B16"/></svg></div></article>
   </div>
 </section>
 
@@ -287,7 +316,7 @@ if (window.RASTREAR) {
 </section>
 
 <section class="bruno" id="bruno" style="padding-top:0">
-  <img src="bruno.jpeg" alt="Bruno Ferracini" loading="lazy">
+  <div class="moldura"><img src="bruno.jpeg" alt="Bruno Ferracini" loading="lazy"></div>
   <div><h2>Eu também <em>aprendi errando.</em></h2>
   <p>Sou o Bruno Ferracini. Eu já tinha uma loja física quando decidi vender pela internet. Se eu sabia vender no balcão, podia aprender a vender na tela.</p>
   <p>Não encontrei ninguém que dissesse com clareza o que fazer e em que ordem, então organizei o meu próprio caminho.</p>
@@ -350,6 +379,7 @@ var CHECKOUT = {
     $('j-roas').textContent = String(x.r).replace('.', ',');
     bts.forEach(function (b) { b.disabled = false; b.className = ''; });
     $('j-resposta').hidden = true;
+    var tx = $('j-nome').parentNode; tx.classList.remove('troca'); void tx.offsetWidth; tx.classList.add('troca');
   }
   bts.forEach(function (b) { b.addEventListener('click', function () {
     var x = P[i], acertou = b.dataset.r === x.c; if (acertou) ok++;
@@ -375,6 +405,71 @@ var CHECKOUT = {
     });
     [document.querySelector('.topo'), $('desafio'), $('planos'), document.querySelector('.fim')].forEach(function (e) { o.observe(e); });
   }
+})();
+</script>
+<script>
+/* Efeitos: camadas com profundidade, blocos que surgem e cartões que reagem ao mouse. */
+(function () {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var raiz = document.documentElement, todos = function (q) { return [].slice.call(document.querySelectorAll(q)); };
+  var mouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  raiz.classList.add('mov');
+  todos('.barras, .checa, .rede').forEach(function (b) { [].forEach.call(b.children, function (e, n) { e.style.setProperty('--n', n); }); });
+
+  // 1. Surgir ao rolar
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -9% 0px' });
+  function prepara(q, classe, passo) {
+    todos(q).forEach(function (e, n) { e.classList.add(classe); if (passo) e.style.setProperty('--d', (n % passo) * .1 + 's'); io.observe(e); });
+  }
+  prepara('main h2, main .sub, .bruno p, .jogo', 'sobe');
+  prepara('.resumo > div', 'sobe', 3); prepara('details', 'sobe', 5);
+  prepara('.prints figure, .plano', 'surge', 2); prepara('.bloco, .moldura, .arco', 'surge', 3);
+
+  // 2. Profundidade: cada camada anda numa velocidade
+  var cena = document.querySelector('.cena'), topo = document.querySelector('.topo');
+  var camadas = todos('.prints figure').map(function (e, n) { return { e: e, v: innerWidth < 700 ? 0 : [-.05, .07, -.05, .07][n] }; });
+  todos('.moldura img').forEach(function (e) { camadas.push({ e: e, v: -.055, max: 30 }); });
+  todos('.arco img').forEach(function (e) { camadas.push({ e: e, v: .1, max: 34, min: 0 }); });
+  camadas.forEach(function (c) { c.pai = c.e.parentNode; });
+  var ax = 0, ay = 0, mx = 0, my = 0, pedido = 0;
+  function limite(x, a, b) { return Math.max(a, Math.min(b, x)); }
+  function quadro() {
+    pedido = 0;
+    var H = innerHeight, c = cena.getBoundingClientRect(), k = innerWidth < 700 ? .5 : 1;
+    // primeiro mede tudo, depois escreve, para não travar o celular
+    var ms = camadas.map(function (l) { var q = l.pai.getBoundingClientRect(); return q.bottom < -200 || q.top > H + 200 ? null : (q.top + q.height / 2) - H / 2; });
+    if (c.bottom > -200) {
+      mx += (ax - mx) * .09; my += (ay - my) * .09;
+      cena.style.setProperty('--mx', mx.toFixed(4)); cena.style.setProperty('--my', my.toFixed(4));
+      cena.style.setProperty('--s', limite((H * .56 - (c.top + c.height / 2)) / H, -.35, .9).toFixed(4));
+      topo.style.setProperty('--g', (scrollY * .16).toFixed(1));
+      if (Math.abs(ax - mx) + Math.abs(ay - my) > .002) pede();
+    }
+    camadas.forEach(function (l, n) {
+      if (ms[n] === null) return;
+      var y = ms[n] * l.v * k;
+      if (l.max) y = limite(y, l.min === undefined ? -l.max : l.min, l.max);
+      l.e.style.translate = '0 ' + y.toFixed(1) + 'px';
+    });
+  }
+  function pede() { if (!pedido) pedido = requestAnimationFrame(quadro); }
+  addEventListener('scroll', pede, { passive: true }); addEventListener('resize', pede); pede();
+
+  // 3. Mouse (só no computador)
+  if (!mouse) return;
+  topo.addEventListener('pointermove', function (e) { ax = e.clientX / innerWidth - .5; ay = e.clientY / innerHeight - .5; pede(); });
+  topo.addEventListener('pointerleave', function () { ax = ay = 0; pede(); });
+  todos('.bloco, .jogo').forEach(function (b) {
+    b.classList.add('luzinha');
+    b.addEventListener('pointermove', function (e) { var q = b.getBoundingClientRect(); b.style.setProperty('--px', e.clientX - q.left + 'px'); b.style.setProperty('--py', e.clientY - q.top + 'px'); });
+  });
+  todos('.plano').forEach(function (b) {
+    b.classList.add('inclina');
+    b.addEventListener('pointermove', function (e) { var q = b.getBoundingClientRect(); b.style.setProperty('--ry', ((e.clientX - q.left) / q.width - .5) * 7 + 'deg'); b.style.setProperty('--rx', (.5 - (e.clientY - q.top) / q.height) * 5 + 'deg'); });
+    b.addEventListener('pointerleave', function () { b.style.setProperty('--rx', '0deg'); b.style.setProperty('--ry', '0deg'); });
+  });
 })();
 </script>
 </body>

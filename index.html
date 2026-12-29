@@ -204,13 +204,13 @@ if (window.RASTREAR) {
   </div>
   <div class="cena">
     <img class="foto" src="bruno-recorte.webp" alt="Bruno Ferracini" width="520" height="520">
-    <div class="ficha f1"><strong class="larga">ROAS mínimo</strong><dl><div><dt>Preço de venda</dt><dd>R$ 60</dd></div><div><dt>Sobra antes do Ads</dt><dd>R$ 20</dd></div><div class="total"><dt>Empata com ROAS</dt><dd>3</dd></div></dl></div>
-    <div class="ficha f2"><strong class="larga">E agora?</strong><ul><li>Escalar<span>Está sobrando</span></li><li>Ajustar<span>Está quase</span></li><li>Pausar<span>Está custando</span></li></ul></div>
+    <div class="ficha f1"><strong class="larga">ROAS ideal</strong><dl><div><dt>Preço de venda</dt><dd>R$ 60</dd></div><div><dt>Lucro da venda</dt><dd>R$ 12</dd></div><div><dt>Até 1/4 no Ads</dt><dd>R$ 3</dd></div><div class="total"><dt>ROAS ideal</dt><dd>20</dd></div></dl></div>
+    <div class="ficha f2"><strong class="larga">E agora?</strong><ul><li>Escalar<span>No ROAS ideal ou acima</span></li><li>Ajustar<span>Abaixo do ROAS ideal</span></li><li>Pausar<span>Produto sem lucro</span></li></ul></div>
     <div class="selo"><b>7 dias</b>de garantia</div>
   </div>
 </header>
 
-<div class="faixa" aria-hidden="true"><div><span>GMV Max</span><span>ROAS mínimo</span><span>Anúncio Triplo A+</span><span>Escolha de produtos</span><span>Análise de concorrentes</span><span>Afiliados da Shopee</span><span>Escalar, ajustar ou pausar</span><span>GMV Max</span><span>ROAS mínimo</span><span>Anúncio Triplo A+</span><span>Escolha de produtos</span><span>Análise de concorrentes</span><span>Afiliados da Shopee</span><span>Escalar, ajustar ou pausar</span></div></div>
+<div class="faixa" aria-hidden="true"><div><span>GMV Max</span><span>ROAS ideal</span><span>Anúncio Triplo A+</span><span>Escolha de produtos</span><span>Análise de concorrentes</span><span>Afiliados da Shopee</span><span>Escalar, ajustar ou pausar</span><span>GMV Max</span><span>ROAS ideal</span><span>Anúncio Triplo A+</span><span>Escolha de produtos</span><span>Análise de concorrentes</span><span>Afiliados da Shopee</span><span>Escalar, ajustar ou pausar</span></div></div>
 
 <main>
 <div class="painel resumo">
@@ -232,13 +232,13 @@ if (window.RASTREAR) {
 
 <section class="centro" id="desafio">
   <h2>Escalar, ajustar <em>ou pausar?</em></h2>
-  <p class="sub">Faça o teste com três produtos. O primeiro engana muita gente.</p>
+  <p class="sub">A regra: o anúncio pode levar no máximo <b style="color:#fff">um quarto do lucro</b> da venda. Agora decida o que fazer com três produtos.</p>
   <div class="jogo">
     <div>
       <p class="passo" id="j-passo"></p><h3 id="j-nome"></h3>
       <dl class="dados">
         <div><dt>Preço de venda</dt><dd class="larga" id="j-preco"></dd></div>
-        <div><dt>Sobra antes do Ads</dt><dd class="larga" id="j-sobra"></dd></div>
+        <div><dt>Lucro antes do Ads</dt><dd class="larga" id="j-sobra"></dd></div>
         <div><dt>ROAS do anúncio</dt><dd class="larga" id="j-roas"></dd></div>
       </dl>
     </div>
@@ -252,7 +252,7 @@ if (window.RASTREAR) {
       <button class="botao" type="button" id="j-proximo"></button>
     </div>
   </div>
-  <p class="letra">Produtos e números inventados para o exercício. "Sobra" é o que fica depois do custo do produto e das taxas.</p>
+  <p class="letra">Produtos e números inventados para o exercício. O lucro antes do Ads é o que fica depois do custo do produto e das taxas. ROAS ideal = preço ÷ lucro × 4.</p>
 </section>
 
 <section class="centro" id="conteudo" style="padding-top:0">
@@ -336,16 +336,17 @@ var CHECKOUT = {
     a.href = CHECKOUT[a.dataset.plan] + (q ? '&' + q : '');
   });
 
-  // Desafio. ROAS mínimo = preço ÷ sobra. Gasto de anúncio por venda = preço ÷ ROAS.
+  // Desafio. Mesma regra do sistema: ROAS ideal = preço ÷ lucro × 4 (o anúncio leva no máximo 1/4 do lucro).
+  // No ideal ou acima: escalar. Abaixo do ideal: ajustar (subir a meta). Sem lucro nem antes do anúncio: pausar.
   var P = [
-    { n: 'Kit de organizadores', p: 100, s: 8, r: 10, c: 'pausar', t: 'ROAS 10 parece ótimo, mas aqui dá prejuízo. Cada venda custa R$ 10 de anúncio e só sobram R$ 8 para pagar. Este produto precisa de ROAS acima de 12,5. Melhor pausar e rever preço e custo.' },
-    { n: 'Luminária de mesa', p: 60, s: 20, r: 6, c: 'escalar', t: 'O ROAS é menor que o do produto anterior, e mesmo assim dá lucro. São R$ 10 de anúncio por venda, contra R$ 20 de sobra. Ficam R$ 10 no seu bolso, então há espaço para investir mais.' },
-    { n: 'Garrafa térmica', p: 40, s: 8, r: 5.5, c: 'ajustar', t: 'Está quase empatado: R$ 7,27 de anúncio para R$ 8 de sobra. Não é hora de colocar mais dinheiro nem de desistir. Primeiro melhore o anúncio e a margem.' }
+    { n: 'Kit de organizadores', p: 60, s: 12, r: 10, c: 'ajustar', t: 'ROAS 10 parece bom, mas cada venda gasta R$ 6 de anúncio, metade do seu lucro de R$ 12. O máximo seria um quarto: R$ 3. O ROAS ideal deste produto é 20. Suba a meta de ROAS antes de pensar em escalar.' },
+    { n: 'Luminária de mesa', p: 50, s: 20, r: 12.5, c: 'escalar', t: 'Aqui o ROAS ideal é 10, e o anúncio está em 12,5. Cada venda gasta R$ 4 de anúncio, menos de um quarto do lucro de R$ 20. Ainda ficam R$ 16 com você, então dá para escalar.' },
+    { n: 'Garrafa térmica', p: 35, s: -2, r: 25, c: 'pausar', t: 'Nem ROAS 25 salva. Este produto já perde R$ 2 por venda antes do anúncio, e o Ads tira mais R$ 1,40. Quanto mais vende, mais você perde. Pause e reveja o preço ou o custo.' }
   ], i = 0, ok = 0, bts = [].slice.call($('j-opcoes').children);
   function mostra() {
     var x = P[i];
     $('j-passo').textContent = 'Produto ' + (i + 1) + ' de ' + P.length;
-    $('j-nome').textContent = x.n; $('j-preco').textContent = 'R$ ' + x.p; $('j-sobra').textContent = 'R$ ' + x.s;
+    $('j-nome').textContent = x.n; $('j-preco').textContent = 'R$ ' + x.p; $('j-sobra').textContent = (x.s < 0 ? '−' : '') + 'R$ ' + Math.abs(x.s);
     $('j-roas').textContent = String(x.r).replace('.', ',');
     bts.forEach(function (b) { b.disabled = false; b.className = ''; });
     $('j-resposta').hidden = true;

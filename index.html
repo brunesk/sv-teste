@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"> <!-- REMOVER ao publicar de verdade -->
+<title>Treinamento Acelera Shopee</title>
+<meta name="description" content="Treinamento prático de Shopee Ads (GMV Max) para vendedores: passo a passo para estruturar, acompanhar e ajustar seus anúncios.">
+<meta property="og:title" content="Treinamento Acelera Shopee">
+<meta property="og:description" content="Aprenda a estruturar, acompanhar e ajustar seus anúncios na Shopee com um método passo a passo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c1220; --bg-2:#111a2e; --card:#16213a; --line:#243252;
+    --text:#eef2fb; --muted:#9fb0cf; --accent:#ff7a1a; --accent-2:#ffb347;
+    --ok:#3ddc97; --radius:16px; --gutter:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 var(--gutter)}
+  section{padding:56px 0}
+  .alt{background:var(--bg-2)}
+  h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+  h1{font-size:clamp(30px,6vw,52px);font-weight:800}
+  h2{font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:14px}
+  h3{font-size:18px;font-weight:700;margin-bottom:6px}
+  .lead{color:var(--muted);font-size:clamp(16px,2.2vw,19px);max-width:62ch}
+  .center{text-align:center}.center .lead{margin-inline:auto}
+  .grad{background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2);border:1px solid var(--line);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--accent-2),var(--accent));color:#1a0d00;font-weight:800;font-size:17px;padding:16px 28px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 30px -10px rgba(255,122,26,.7);transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
+  .topbar{background:var(--accent);color:#1a0d00;font-size:13px;font-weight:700;text-align:center;padding:8px var(--gutter)}
+  .hero{padding:48px 0 56px;background:radial-gradient(900px 400px at 80% -10%,rgba(255,122,26,.18),transparent 60%)}
+  .hero .grid{display:grid;gap:36px;align-items:center}
+  @media(min-width:900px){.hero .grid{grid-template-columns:1.15fr .85fr}}
+  .checks{list-style:none;display:grid;gap:8px;margin:20px 0 26px}
+  .checks li{display:flex;gap:10px;align-items:flex-start;color:var(--text)}
+  .checks li::before{content:"✓";color:var(--ok);font-weight:800}
+  .price-line{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}
+  .price-line small{color:var(--muted)}
+  .hero-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .hero-card .photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;margin-bottom:14px}
+  .hero-card p{color:var(--muted);font-size:15px}
+  .cards{display:grid;gap:14px;margin-top:28px}
+  @media(min-width:700px){.cards.c2{grid-template-columns:1fr 1fr}.cards.c3{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card p{color:var(--muted);font-size:15px}
+  .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(255,122,26,.15);color:var(--accent-2);font-weight:800;margin-bottom:12px}
+  .tag{font-size:12px;font-weight:700;color:var(--accent-2);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+  .plans{display:grid;gap:18px;margin-top:30px}
+  @media(min-width:800px){.plans{grid-template-columns:1fr 1fr;align-items:stretch}}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column}
+  .plan.best{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 30px 60px -30px rgba(255,122,26,.5);position:relative}
+  .plan .badge{position:absolute;top:-13px;left:22px;background:var(--accent);color:#1a0d00;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;letter-spacing:.06em}
+  .plan ul{list-style:none;margin:16px 0 22px;display:grid;gap:10px;flex:1}
+  .plan li{display:flex;gap:10px;color:var(--text);font-size:15px}
+  .plan li::before{content:"✓";color:var(--ok);font-weight:800}
+  .plan li.off{color:var(--muted);text-decoration:line-through}
+  .plan li.off::before{content:"–";color:var(--muted)}
+  .price{font-size:44px;font-weight:800;letter-spacing:-.03em}
+  .price span{font-size:15px;color:var(--muted);font-weight:500}
+  .guarantee{display:grid;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  @media(min-width:700px){.guarantee{grid-template-columns:auto 1fr}}
+  .seal{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:rgba(61,220,151,.12);border:2px solid var(--ok);color:var(--ok);font-weight:800;text-align:center;line-height:1.1;font-size:15px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::after{content:"+";color:var(--accent-2);font-size:20px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin-top:10px;font-size:15px}
+  .about{display:grid;gap:26px;align-items:center}
+  @media(min-width:800px){.about{grid-template-columns:.7fr 1.3fr}}
+  .about img{width:100%;max-width:340px;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line)}
+  .proofs{columns:3 280px;column-gap:14px;margin-top:24px}
+  .proofs img{width:100%;margin-bottom:14px;break-inside:avoid;border-radius:12px;border:1px solid var(--line)}
+  .note{font-size:13px;color:var(--muted);margin-top:14px}
+  footer{padding:36px 0 24px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+  footer a{color:var(--muted);margin-right:14px}
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(12,18,32,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px var(--gutter)}
+  .sticky .row{max-width:1040px;margin:0 auto;display:flex;gap:12px;align-items:center;justify-content:space-between}
+  .sticky .info{font-size:13px;color:var(--muted);line-height:1.3}
+  .sticky .info b{color:var(--text);font-size:15px}
+  .sticky .btn{padding:12px 20px;font-size:15px;white-space:nowrap}
+  @media(max-width:520px){.sticky .info span{display:none}}
+  /* Calculadora */
+  .calc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,4vw,34px);margin-top:26px}
+  .calc .lbl{color:var(--muted);font-size:15px}
+  .calc .big{font-size:clamp(34px,7vw,56px);font-weight:800;letter-spacing:-.03em;margin:4px 0 14px}
+  .calc input[type=range]{width:100%;accent-color:var(--accent);height:28px}
+  .calc .scale{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:2px}
+  .calc .fields{display:grid;gap:14px;margin:24px 0 8px}
+  @media(min-width:640px){.calc .fields{grid-template-columns:1fr 1fr}}
+  .calc label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
+  .calc .inp{display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:0 14px}
+  .calc .inp span{color:var(--muted);font-weight:700}
+  .calc input[type=number]{width:100%;background:transparent;border:0;color:var(--text);font:inherit;font-size:22px;font-weight:700;padding:12px 0;outline:0}
+  .calc .out{display:grid;gap:14px;margin-top:22px}
+  @media(min-width:640px){.calc .out{grid-template-columns:1fr 1fr}}
+  .calc .box{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--bg)}
+  .calc .box.hl{border-color:var(--ok);background:rgba(61,220,151,.07)}
+  .calc .box .t{font-size:13px;color:var(--muted);font-weight:600}
+  .calc .box .v{font-size:clamp(24px,5vw,32px);font-weight:800;margin-top:4px}
+  .calc .diff{margin-top:14px;border-radius:14px;padding:20px;text-align:center;background:linear-gradient(180deg,#0a1020,#101a30);border:1px solid var(--line)}
+  .calc .diff .v{font-size:clamp(30px,6vw,46px);font-weight:800;color:var(--ok);letter-spacing:-.02em}
+  .calc .diff.neg .v{color:var(--accent-2)}
+</style>
+
+<!-- Rastreamento: Meta, TikTok e Utmify.
+     Só liga em obrunoferracini.com.br (no endereço de teste fica desligado, para não sujar os números).
+     Para testar fora do domínio: abrir a página com ?pixel=1
+     Purchase vem do checkout da Hotmart: não repetir aqui para não duplicar. -->
+<script>
+window.RASTREAR = /(^|\.)obrunoferracini\.com\.br$/.test(location.hostname) || /[?&]pixel=1(&|$)/.test(location.search);
+if (window.RASTREAR) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','1866571983922291');
+  fbq('track','PageView');
+
+  !function(w,d,t){w.TiktokAnalyticsObject=t;var q=w[t]=w[t]||[];q.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];q.setAndDefer=function(o,m){o[m]=function(){o.push([m].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<q.methods.length;i++)q.setAndDefer(q,q.methods[i]);q.load=function(e,n){var u="https://analytics.tiktok.com/i18n/pixel/events.js";q._i=q._i||{};q._i[e]=[];q._i[e]._u=u;q._t=q._t||{};q._t[e]=+new Date;q._o=q._o||{};q._o[e]=n||{};var s=d.createElement("script");s.async=!0;s.src=u+"?sdkid="+e+"&lib="+t;var x=d.getElementsByTagName("script")[0];x.parentNode.insertBefore(s,x)};q.load("D86H6Q3C77UA4K9QFIBG");q.page()}(window,document,"ttq");
+
+  window.pixelId = "6a0d2711d9ff1a6bfdd8287a";
+  ["https://cdn.utmify.com.br/scripts/pixel/pixel.js","https://cdn.utmify.com.br/scripts/utms/latest.js"].forEach(function (u, i) {
+    var s = document.createElement("script"); s.async = true; s.defer = true; s.src = u;
+    if (i === 1) s.setAttribute("data-utmify-prevent-subids", "");
+    document.head.appendChild(s);
+  });
+}
+</script>
+</head>
+<body>
+
+<div class="topbar">Treinamento atualizado em Outubro de 2026</div>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Treinamento de Shopee Ads · GMV Max</span>
+      <h1>Aprenda a <span class="grad">estruturar e ajustar seus anúncios</span> na Shopee, passo a passo</h1>
+      <p class="lead" style="margin-top:16px">Um treinamento direto ao ponto para você entender como o Shopee Ads funciona, montar suas campanhas e tomar decisões com base nos números da sua loja, mesmo começando do zero.</p>
+      <ul class="checks">
+        <li>Aulas práticas, para aplicar na sua própria loja</li>
+        <li>Acompanhamento para tirar dúvidas sobre o conteúdo</li>
+        <li>Acesso vitalício, com atualizações</li>
+      </ul>
+      <div class="price-line">
+        <a class="btn" href="#planos" data-cta="hero">Quero conhecer o treinamento →</a>
+        <small>A partir de <b style="color:var(--text)">R$ 39</b> · Garantia de 7 dias</small>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <img class="photo" src="bruno.jpeg" alt="Bruno Ferracini, criador do Acelera Shopee">
+      <h3>Bruno Ferracini</h3>
+      <p>Vendedor na Shopee e criador do Acelera Shopee. Você aprende com quem aplica o conteúdo na própria loja.</p>
+    </aside>
+  </div>
+</header>
+
+<section class="alt" id="aprender">
+  <div class="wrap">
+    <h2>O que você vai aprender</h2>
+    <p class="lead">O conteúdo é organizado em passos curtos, do básico ao ajuste fino das campanhas.</p>
+    <div class="cards c3">
+      <div class="card"><div class="num">1</div><h3>Shopee Ads e GMV Max</h3><p>Como a ferramenta funciona, o que cada configuração faz e como montar sua primeira campanha sem se perder nas métricas.</p></div>
+      <div class="card"><div class="num">2</div><h3>Escalar, pausar ou desativar</h3><p>Como avaliar um produto com os números da sua loja e decidir quando vale investir mais, ajustar ou parar.</p></div>
+      <div class="card"><div class="num">3</div><h3>Checklist do Anúncio Triplo A+</h3><p>Um roteiro para revisar o título, as imagens e a estrutura do seu anúncio antes de colocá-lo no ar.</p></div>
+      <div class="card"><div class="num">4</div><h3>Modelo de campanha simples</h3><p>Uma estrutura prática de campanha para Shopee Ads, que você aplica e acompanha no seu ritmo.</p></div>
+      <div class="card"><div class="num">5</div><h3>Escolha de produtos</h3><p>Como procurar produtos com potencial, analisar concorrentes e evitar apostar em itens sem demanda.</p></div>
+      <div class="card"><div class="num">6</div><h3>Afiliados da Shopee</h3><p>Como desbloquear e usar o sistema de afiliados da Shopee como uma fonte a mais de vendas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="calculadora">
+  <div class="wrap">
+    <div class="center">
+      <h2>Quanto você investe em anúncios para faturar o mesmo?</h2>
+      <p class="lead">Teste com os números da sua loja. O ROAS mostra quantos reais voltam em vendas para cada R$ 1 investido em anúncios. Quanto maior, menos você precisa investir para faturar o mesmo valor.</p>
+    </div>
+    <div class="calc" id="calc">
+      <div class="lbl">Se você fatura (ou quer faturar) por mês:</div>
+      <div class="big" id="c-rev">R$ 50.000,00</div>
+      <input type="range" id="c-range" min="1000" max="500000" step="1000" value="50000" aria-label="Faturamento mensal">
+      <div class="scale"><span>R$ 1.000</span><span>R$ 500.000</span></div>
+
+      <div class="fields">
+        <div>
+          <label for="c-now">ROAS de hoje na sua loja</label>
+          <div class="inp"><span>×</span><input type="number" id="c-now" min="1" max="100" step="0.5" value="8" inputmode="decimal"></div>
+        </div>
+        <div>
+          <label for="c-goal">ROAS que você quer atingir</label>
+          <div class="inp"><span>×</span><input type="number" id="c-goal" min="1" max="100" step="0.5" value="12" inputmode="decimal"></div>
+        </div>
+      </div>
+
+      <div class="out">
+        <div class="box"><div class="t">Investimento em anúncios com o ROAS de hoje</div><div class="v" id="c-spend-now">—</div></div>
+        <div class="box hl"><div class="t">Investimento com o ROAS que você quer atingir</div><div class="v" id="c-spend-goal">—</div></div>
+      </div>
+      <div class="diff" id="c-diff">
+        <div class="t" id="c-diff-t" style="font-size:14px;color:var(--muted)">—</div>
+        <div class="v" id="c-diff-v">—</div>
+      </div>
+      <p class="note">Simulação com os números que você escolhe: investimento = faturamento ÷ ROAS. Não é promessa de resultado. O ROAS de cada loja depende do produto, do preço, da concorrência e do investimento. Os valores de exemplo são só para você testar. Antes de qualquer meta, lembre que existe um ROAS mínimo para a sua loja não ter prejuízo, que depende da sua margem. O treinamento ensina a calcular o seu.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Para quem é este treinamento</h2>
+    <div class="cards c2">
+      <div class="card"><h3>É para você se…</h3><p>Já vende ou quer vender na Shopee, usa (ou quer usar) o Shopee Ads e está cansado de ajustar anúncio no escuro.</p></div>
+      <div class="card"><h3>Não é para você se…</h3><p>Procura uma fórmula pronta que dispensa estudo e acompanhamento. O método ensina a decidir com números, e isso exige aplicação.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="como-funciona">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="cards c3">
+      <div class="card"><div class="tag">Passo 1</div><h3>Você acessa as aulas</h3><p>Depois da compra, o acesso chega no seu e-mail pela plataforma de pagamento.</p></div>
+      <div class="card"><div class="tag">Passo 2</div><h3>Você aplica na sua loja</h3><p>Cada aula tem uma ação prática. Você faz no seu tempo, com os seus produtos.</p></div>
+      <div class="card"><div class="tag">Passo 3</div><h3>Você acompanha e ajusta</h3><p>Com os números na mão, você decide o que manter, ajustar ou pausar. Dúvidas, você leva ao grupo e ao acompanhamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="bonus">
+  <div class="wrap">
+    <h2>Bônus inclusos</h2>
+    <div class="cards c2">
+      <div class="card"><div class="tag">Bônus 1</div><h3>Grupo fechado de alunos</h3><p>Troca de experiência com outros vendedores e com o Bruno, para tirar dúvidas do dia a dia.</p></div>
+      <div class="card"><div class="tag">Bônus 2</div><h3>Aula de análise de concorrentes</h3><p>Como observar o que outros vendedores fazem e o que isso diz sobre os seus produtos.</p></div>
+      <div class="card"><div class="tag">Bônus 3</div><h3>Automação do processo de vendas</h3><p>Como usar ferramentas para ganhar tempo em tarefas repetitivas da sua loja.</p></div>
+      <div class="card"><div class="tag">Bônus 4</div><h3>Para quem está começando</h3><p>Um roteiro para quem começa a loja com pouco investimento e precisa priorizar o que fazer primeiro.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="planos">
+  <div class="wrap">
+    <div class="center">
+      <h2>Escolha o seu plano</h2>
+      <p class="lead">Pagamento pela Hotmart, com cartão em até 11x ou Pix.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <div class="tag">Plano Básico</div>
+        <div class="price">R$ 39 <span>à vista</span></div>
+        <ul>
+          <li>4 aulas do treinamento</li>
+          <li>Checklist do Anúncio Triplo A+</li>
+          <li>Modelo de campanha do GMV Max</li>
+          <li>Grupo de alunos</li>
+          <li class="off">Treinamento completo</li>
+          <li class="off">Acompanhamento via WhatsApp</li>
+        </ul>
+        <a class="btn ghost" href="#" data-plan="basico" data-cta="plano-basico">Quero o plano básico</a>
+      </article>
+      <article class="plan best">
+        <span class="badge">MAIS ESCOLHIDO</span>
+        <div class="tag">Plano VIP</div>
+        <div class="price">R$ 79 <span>ou 11x de R$ 8,77</span></div>
+        <ul>
+          <li>Treinamento completo, todas as aulas</li>
+          <li>Acesso vitalício e atualizações</li>
+          <li>Grupo de alunos</li>
+          <li>Acompanhamento via WhatsApp</li>
+          <li>Como escolher produtos com potencial</li>
+          <li>Passo a passo do zero ao avançado</li>
+          <li>Como usar o sistema de afiliados da Shopee</li>
+        </ul>
+        <a class="btn" href="#" data-plan="vip" data-cta="plano-vip">Quero o plano VIP →</a>
+      </article>
+    </div>
+    <p class="note center">Pagamento processado pela Hotmart. Seus dados de cartão não passam por este site.</p>
+  </div>
+</section>
+
+<section id="garantia">
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="seal">7 DIAS<br>DE<br>GARANTIA</div>
+      <div>
+        <h2 style="margin-bottom:8px">Garantia de 7 dias</h2>
+        <p class="lead">Acesse o conteúdo e, se não gostar por qualquer motivo dentro de 7 dias, peça o reembolso direto na plataforma da Hotmart. O valor é devolvido integralmente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos: só aparece se houver prints reais em window.TESTIMONIALS (ver script no fim do arquivo). -->
+<section class="alt" id="depoimentos" hidden>
+  <div class="wrap">
+    <h2>O que alguns alunos disseram</h2>
+    <div class="proofs" id="proofs"></div>
+    <p class="note">Mensagens reais de alunos, com nomes e telefones ocultados. Os resultados variam de pessoa para pessoa e dependem de cada loja, produto e aplicação.</p>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap about">
+    <img src="bruno.jpeg" alt="Bruno Ferracini">
+    <div>
+      <h2>Quem está por trás</h2>
+      <p class="lead" style="margin-bottom:12px">Sou o Bruno Ferracini. Antes de vender online, tentei várias coisas e mantive uma loja física, por isso aprendi na prática o que é vender e gerir um negócio.</p>
+      <p class="lead">Levei essa experiência para os marketplaces, aprendi com erros e acertos e organizei tudo em um passo a passo claro, para quem está começando não precisar passar pelos mesmos tropeços.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap" style="max-width:780px">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como faço para ter acesso ao treinamento?</summary><p>Depois da compra, você recebe no seu e-mail o login e a senha enviados pela plataforma Hotmart.</p></details>
+    <details><summary>Preciso ter experiência com anúncios?</summary><p>Não. O treinamento começa do básico. O que ajuda é você já ter, ou estar montando, uma loja na Shopee para aplicar o conteúdo.</p></details>
+    <details><summary>Quais são as formas de pagamento?</summary><p>Cartão de crédito em até 11x ou Pix, pela Hotmart.</p></details>
+    <details><summary>Como funciona a garantia?</summary><p>Você tem 7 dias para acessar o conteúdo. Se não gostar, solicita o reembolso diretamente na Hotmart e recebe o valor integral.</p></details>
+    <details><summary>O treinamento garante resultados?</summary><p>Não. Ninguém pode garantir resultado, porque ele depende do produto, do preço, da concorrência, do investimento e da aplicação de cada pessoa. O que o treinamento oferece é método e acompanhamento.</p></details>
+    <details><summary>Tenho acesso ao Bruno?</summary><p>No plano VIP, sim: há acompanhamento via WhatsApp para dúvidas sobre o conteúdo.</p></details>
+  </div>
+</section>
+
+<section class="center">
+  <div class="wrap">
+    <h2>Pronto para começar?</h2>
+    <p class="lead" style="margin-bottom:22px">Comece pelo plano que fizer sentido para a sua loja agora. Você tem 7 dias para decidir.</p>
+    <a class="btn" href="#planos" data-cta="final">Ver os planos →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p style="margin-bottom:10px"><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos de Uso</a></p>
+    <p>Este treinamento não garante resultados. Os resultados dependem de cada loja, produto, investimento e aplicação do conteúdo.</p>
+    <p style="margin-top:8px">Este site não é afiliado ao Facebook, ao Instagram ou à Meta, nem à Shopee. Shopee e Meta são marcas de seus respectivos donos.</p>
+    <p style="margin-top:8px">© 2026 Bruno Ferracini. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <div class="row">
+    <div class="info"><b>Plano VIP · R$ 79</b><br><span>Garantia de 7 dias</span></div>
+    <a class="btn" href="#planos" data-cta="sticky">Ver os planos</a>
+  </div>
+</div>
+
+<script>
+  /* ===== CONFIGURAÇÃO ===== */
+  var CHECKOUT = {
+    // Ofertas da Hotmart (conferidas em 29/12/2026): VIP R$ 79 e Básico R$ 39.
+    vip:    "https://pay.hotmart.com/N101811691C?off=ttcssvvi&checkoutMode=10",
+    basico: "https://pay.hotmart.com/M102791030I?off=wolkumtk&checkoutMode=10"
+  };
+  // Prints reais de alunos (caminhos de imagem). Vazio = a seção de depoimentos fica escondida.
+  window.TESTIMONIALS = [1, 2, 3, 4, 5].map(function (n) { return "depoimentos/aluno-" + n + ".webp"; });
+
+  /* ===== CALCULADORA ===== */
+  (function () {
+    var brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+    var $ = function (id) { return document.getElementById(id); };
+    var range = $('c-range'), now = $('c-now'), goal = $('c-goal');
+    function num(el) { var v = parseFloat(String(el.value).replace(',', '.')); return isFinite(v) && v > 0 ? v : 0; }
+    function update() {
+      var rev = parseFloat(range.value) || 0, a = num(now), b = num(goal);
+      $('c-rev').textContent = brl.format(rev);
+      var sa = a ? rev / a : 0, sb = b ? rev / b : 0;
+      $('c-spend-now').textContent = a ? brl.format(sa) : '—';
+      $('c-spend-goal').textContent = b ? brl.format(sb) : '—';
+      var box = $('c-diff'), t = $('c-diff-t'), v = $('c-diff-v');
+      if (!a || !b) { t.textContent = 'Preencha os dois ROAS'; v.textContent = '—'; box.classList.remove('neg'); return; }
+      var d = sa - sb;
+      if (d > 0.5) { t.textContent = 'Você precisaria investir esta quantia a menos por mês, para faturar o mesmo valor:'; v.textContent = brl.format(d); box.classList.remove('neg'); }
+      else if (d < -0.5) { t.textContent = 'Com esse ROAS, você precisaria investir esta quantia a mais por mês:'; v.textContent = brl.format(-d); box.classList.add('neg'); }
+      else { t.textContent = 'Os dois ROAS pedem o mesmo investimento.'; v.textContent = brl.format(0); box.classList.remove('neg'); }
+    }
+    ['input', 'change'].forEach(function (e) { range.addEventListener(e, update); now.addEventListener(e, update); goal.addEventListener(e, update); });
+    update();
+  })();
+
+  /* ===== COMPORTAMENTO ===== */
+  (function () {
+    function track(ev, data) { try { if (window.fbq) fbq('track', ev, data || {}); } catch (e) {} }
+
+    // Botões dos planos: dispara InitiateCheckout e manda para o checkout, preservando os parâmetros da URL (utm, fbclid).
+    document.querySelectorAll('[data-plan]').forEach(function (a) {
+      var plan = a.getAttribute('data-plan');
+      var base = CHECKOUT[plan];
+      if (!base) return;
+      var qs = window.location.search ? window.location.search.replace(/^\?/, '') : '';
+      a.href = base + (qs ? (base.indexOf('?') > -1 ? '&' : '?') + qs : '');
+      a.addEventListener('click', function () {
+        track('InitiateCheckout', { content_name: 'Acelera Shopee - ' + plan, currency: 'BRL', value: plan === 'vip' ? 79 : 39 });
+      });
+    });
+
+    // Depoimentos: só renderiza se houver imagens reais.
+    var list = window.TESTIMONIALS || [];
+    if (list.length) {
+      var box = document.getElementById('proofs');
+      list.forEach(function (src) {
+        var img = document.createElement('img'); img.src = src; img.alt = 'Depoimento de aluno'; box.appendChild(img);
+      });
+      document.getElementById('depoimentos').hidden = false;
+    }
+  })();
+</script>
+</body>
+</html>

@@ -202,7 +202,7 @@ footer p{max-width:86ch;margin:8px auto 0}footer a{display:inline-flex;min-heigh
 <!-- Rastreamento: Meta, TikTok e Utmify.
      Só liga em obrunoferracini.com.br (no endereço de teste fica desligado, para não sujar os números).
      Para testar fora do domínio: abrir a página com ?pixel=1
-     Purchase vem do checkout da Hotmart: não repetir aqui para não duplicar. -->
+     Purchase deve vir do checkout da Looma (falta conferir o pixel lá): não repetir aqui para não duplicar. -->
 <script>
 window.RASTREAR = /(^|\.)obrunoferracini\.com\.br$/.test(location.hostname) || /[?&]pixel=1(&|$)/.test(location.search);
 if (window.RASTREAR) {
@@ -212,7 +212,7 @@ if (window.RASTREAR) {
 
   !function(w,d,t){w.TiktokAnalyticsObject=t;var q=w[t]=w[t]||[];q.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];q.setAndDefer=function(o,m){o[m]=function(){o.push([m].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<q.methods.length;i++)q.setAndDefer(q,q.methods[i]);q.load=function(e,n){var u="https://analytics.tiktok.com/i18n/pixel/events.js";q._i=q._i||{};q._i[e]=[];q._i[e]._u=u;q._t=q._t||{};q._t[e]=+new Date;q._o=q._o||{};q._o[e]=n||{};var s=d.createElement("script");s.async=!0;s.src=u+"?sdkid="+e+"&lib="+t;var x=d.getElementsByTagName("script")[0];x.parentNode.insertBefore(s,x)};q.load("D86H6Q3C77UA4K9QFIBG");q.page()}(window,document,"ttq");
 
-  // Utmify: só o script que leva as UTMs até a Hotmart. O pixel deles está desativado na conta (PIXEL_DISABLED, 29/12/2026).
+  // Utmify: só o script que leva as UTMs até o checkout. O pixel deles está desativado na conta (PIXEL_DISABLED, 29/12/2026).
   var u = document.createElement("script"); u.async = true; u.src = "https://cdn.utmify.com.br/scripts/utms/latest.js";
   u.setAttribute("data-utmify-prevent-subids", ""); document.head.appendChild(u);
 }
@@ -297,22 +297,22 @@ if (window.RASTREAR) {
 
 <section class="centro" id="planos" style="padding-top:0">
   <h2>Escolha <em>seu plano.</em></h2>
-  <p class="sub">Pagamento único pela Hotmart. O acesso chega no seu e-mail.</p>
+  <p class="sub">Pagamento único pela Looma. O acesso chega no seu e-mail.</p>
   <div class="planos">
     <article class="plano vip">
       <h3>VIP</h3><p>O treinamento completo, comigo por perto.</p>
-      <p class="preco larga">R$ 79</p><p class="vezes">ou 11x de R$ 8,77</p>
+      <p class="preco larga">R$ 79</p><p class="vezes">no Pix ou no cartão</p>
       <ul><li>Todas as aulas, do zero ao avançado</li><li>Dúvidas comigo no WhatsApp</li><li>Acesso vitalício e atualizações</li><li>Grupo de alunos</li><li>Escolha de produtos e concorrentes</li><li>Afiliados da Shopee</li></ul>
       <a class="botao preto" href="#" data-plan="vip">Quero o VIP <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h15M11 4l6 6-6 6"/></svg></a>
     </article>
     <article class="plano basico">
       <h3>Básico</h3><p>Para conhecer o método.</p>
-      <p class="preco larga">R$ 39</p><p class="vezes">ou 5x de R$ 8,64</p>
+      <p class="preco larga">R$ 39</p><p class="vezes">no Pix ou no cartão</p>
       <ul><li>4 aulas do treinamento</li><li>Checklist do Anúncio Triplo A+</li><li>Modelo de campanha no GMV Max</li><li>Grupo de alunos</li></ul>
       <a class="botao" href="#" data-plan="basico">Quero o Básico</a>
     </article>
   </div>
-  <p class="sub"><b style="color:#fff">Garantia de 7 dias.</b> Entre, assista e veja se é para você. Se não gostar, peça o reembolso na Hotmart e receba tudo de volta.</p>
+  <p class="sub"><b style="color:#fff">Garantia de 7 dias.</b> Entre, assista e veja se é para você. Se não gostar, peça o reembolso nesse prazo e receba tudo de volta.</p>
 </section>
 
 <section class="bruno" id="bruno" style="padding-top:0">
@@ -327,9 +327,9 @@ if (window.RASTREAR) {
   <h2>Dúvidas</h2>
   <div>
     <details><summary>Preciso já saber anunciar?</summary><p>Não. O treinamento começa do básico. Ajuda se você já tem, ou está montando, uma loja na Shopee para aplicar as aulas.</p></details>
-    <details><summary>Como recebo o acesso?</summary><p>Depois da compra, a Hotmart envia seu login e sua senha por e-mail.</p></details>
+    <details><summary>Como recebo o acesso?</summary><p>Quando o pagamento é aprovado, você recebe um e-mail com o link da área do aluno. Lá, é só criar sua senha e assistir.</p></details>
     <details><summary>Vou poder falar com o Bruno?</summary><p>Sim, no plano VIP você tira dúvidas sobre o conteúdo comigo no WhatsApp. Os dois planos dão acesso ao grupo de alunos.</p></details>
-    <details><summary>Quais são as formas de pagamento?</summary><p>Pix ou cartão de crédito, pela Hotmart. O VIP pode ser parcelado em até 11 vezes e o Básico em até 5.</p></details>
+    <details><summary>Quais são as formas de pagamento?</summary><p>Pix ou cartão de crédito, pela Looma.</p></details>
     <details><summary>O treinamento garante resultado?</summary><p>Não. O resultado depende do produto, do preço, da concorrência, do investimento e da aplicação de cada pessoa. O que você recebe é método e acompanhamento.</p></details>
   </div>
 </section>
@@ -353,16 +353,16 @@ if (window.RASTREAR) {
 
 <script>
 var CHECKOUT = {
-  // Ofertas da Hotmart (conferidas em 29/12/2026): VIP R$ 79 e Básico R$ 39.
-  vip:    "https://pay.hotmart.com/N101811691C?off=ttcssvvi&checkoutMode=10",
-  basico: "https://pay.hotmart.com/M102791030I?off=wolkumtk&checkoutMode=10"
+  // Looma (conferido em 01/01/2027): VIP R$ 79 e Básico R$ 39, cartão só em 1x.
+  vip:    "https://pay.looma.app.br/64BJWJ",
+  basico: "https://pay.looma.app.br/M79DCX"
 };
 (function () {
   var $ = function (i) { return document.getElementById(i); };
-  // Leva utm e fbclid até o checkout. InitiateCheckout não é disparado aqui: conferir o da Hotmart no Gerenciador de Eventos.
+  // Leva utm e fbclid até o checkout. InitiateCheckout não é disparado aqui: conferir o da Looma no Gerenciador de Eventos.
   document.querySelectorAll('[data-plan]').forEach(function (a) {
     var q = location.search.slice(1);
-    a.href = CHECKOUT[a.dataset.plan] + (q ? '&' + q : '');
+    a.href = CHECKOUT[a.dataset.plan] + (q ? '?' + q : '');
   });
 
   // Desafio. Mesma regra do sistema: ROAS ideal = preço ÷ lucro × 4 (o anúncio leva no máximo 1/4 do lucro).
